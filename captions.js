@@ -1,0 +1,41 @@
+// 精挑細選照片的小註解：fileId → 一句話。想改就直接改句子；刪掉那一行，那張照片就不顯示註解。
+window.CAPTIONS = {
+  "1IBAQMRETHBcjv5WW-jbCSulEEUh7ZZlb": "妳站在書櫃旁的窗邊，整間書房都亮了", // DSC07530.jpg
+  "17Pnot4xF2qA6GSZyNLSAuPBPNvAZqX38": "從背後牽住妳的手，妳笑得好害羞", // DSC07546.jpg
+  "1xNyGRcAgvfEXD4oy0spTU4xMQ_NlZ2c0": "妳往我身上一靠，我差點站不穩", // DSC07562.jpg
+  "1Mtf3wr7hI4IHMy_bFpM9k9VmNZ3wYT-I": "一個人靠牆有點寂寞，還好妳馬上就入鏡了", // DSC07564.jpg
+  "11RrLeHbuC3nB8H-Sai4xhXWaMhIPQJuY": "燈串底下妳抬頭的樣子，比星星還亮", // DSC07574.jpg
+  "1CDsZ2Fv2fm7bkZSWcnM6pu0KkxF-cSeY": "抱著妳的時候，頭上的燈都不重要了", // DSC07578.jpg
+  "1YdnxjGATx8PjazaLDgQTIU7uSbyv3Z12": "妳拿著小豬逗女兒，笑得比她還開心", // DSC07622.jpg
+  "1QUYSDnGGw8AQXi9D2Cpcf56xSUwmAg-i": "戴上小皇冠的妳，跟揮手的小公主一樣可愛", // DSC07651.jpg
+  "1y5C4jcdi7p1kLxIybFitr_AYtGcNBgVf": "女兒戴墨鏡耍酷，我們兩個看到入迷", // DSC07666.jpg
+  "1ziK_252UHxeWIaMD3u5hsGhyPoU9uSPy": "女兒張大嘴看地球儀，妳的笑好溫柔", // DSC07740.jpg
+  "1Hg7oDun-pczCaWnzj2ZqOVZEM8KE9oSR": "我們三個人，一起抱著一個小小的世界", // DSC07745.jpg
+  "1oYu0gKD05AqQE9G2imvqNfBYCx9diRvS": "一手一顆地球，跟妳一樣貪心又可愛", // DSC07747.jpg
+  "1hKnD0nZ2irqdcVTvUXttWRarEAbTJcjL": "她抬頭眨眼的樣子，根本是妳的翻版", // DSC07748.jpg
+  "1dtI_k7ZBLm2ZPjW767MV3fzIHLydWdE_": "這通電話，一定是打給最愛的媽媽妳", // DSC07753.jpg
+  "1yjkeQIim7qgZGag2UmnU0aCKZaursQy3": "用花遮住半張臉，眼睛還是藏不住笑", // DSC07789.jpg
+  "15csg4b9qR82mK4oNVLJcUwzFOWHhPDbH": "戴上紅色小耳朵，妳笑到眼睛瞇成一條線", // DSC07803.jpg
+  "1KKonOk_1DLFaRbjBiWM6A0eNIRSP3034": "妳把手伸過來的樣子，像在說就是你了", // DSC07804.jpg
+  "1jzGxeTJkJ670GQzlbtrYLa_L6Q0BGd8I": "捧著這顆大鑽戒，是我最認真的表情", // DSC07815.jpg
+  "1qI9MJjzQaR33MHD8aLTvSkUCH45uY2qb": "妳戴紅的、我戴黑的，傻氣也要成雙", // DSC07817.jpg
+  "1IF0HRN9ZI-3Dy0BHvWOzYgfSE9dp1JXF": "頭紗底下的小世界，只裝得下我們兩個", // DSC07826.jpg
+  "1hvT0HymGIwngjHyTGwg8sVO2tOkLAgJC": "妳抱著乾燥花站在我身邊，笑得好甜", // DSC07837.jpg
+  "1Q2Sr4ZjeC1YHQy6VsGo8lYayY_gw_GdS": "妳伸手鬧我的樣子，我一輩子都看不膩", // DSC07841.jpg
+  "1rl0CjhNbZ3G5k6um6SBGx2roDc9D-1w8": "妳托著臉看鏡頭，我學妳，還是妳可愛", // DSC07849.jpg
+  "1wE8BApgi5eBbDyd2ojfOiYt78jLFCdSb": "單膝跪下的這一刻，我是認真的", // DSC07866.jpg
+  "1hByhbgoUbiY8t1BLzxgCDZeux22Ovu6C": "隔著一點距離看妳，妳還是在發光", // DSC07871.jpg
+  "1fLM7ICstiMHQg_kOF9S2gwaDSvCa_oNH": "整面玫瑰都在，妳還是最美的那一朵", // DSC07895.jpg
+  "1K4JMZ8oEiQcdOa6rHAg_705IfaBM3csb": "低頭轉著戒指，想的都是妳", // DSC07927.jpg
+  "11XOPOVvwIkCRDEuh-KDMDR3ekUkZSSB5": "換上深藍禮服的妳，一出場我就愣住了", // DSC07933.jpg
+  "1nSp2R60L8jwR9SEEoLPYqXdWMFZSnuQ9": "在長廊裡靠近妳，心跳聲好像有回音", // DSC07934.jpg
+  "1cTS2s4cIg0OEJ9SjkICXDJEmn4vT1R33": "鼻尖快碰到的時候，妳還是忍不住笑了", // DSC07936.jpg
+  "189N5uYuuX-HB66W5CP2mhhbUh6QCgOMm": "一個人站在光裡，妳美得像電影海報", // DSC07939.jpg
+  "1HLpgdgfY5o4MeL8_3gM5fAuwXNbxNSFt": "從後面抱住妳，親一下額頭，什麼都不用說", // DSC07941.jpg
+  "1aP6vME7ev8YCpE2QmD8ilGwIW6x7ps-0": "在花牆前回眸，妳比滿牆的花還好看", // DSC07950.jpg
+  "1VLkeeDhQdY8OkoBSmtNaAwulbqLLiR7d": "妳從後面抱著我，像抱住了全世界", // DSC07961.jpg
+  "1G79FT06-50ar4Ggqsugso6OM5ky4NmnH": "這張我很努力裝酷，妳看了不准笑", // DSC07964.jpg
+  "1hg-F0kie3mY7i7JeQZovwkUQAVTFIw53": "我坐著，妳靠著，這樣剛剛好", // DSC07965.jpg
+  "1B8NKZo4VdA12Pqy9Un5c8ck_xuA6EyIF": "妳捧著我的臉，我就乖乖不動了", // DSC07967.jpg
+  "1gqwD39Afyjo0i7rWLvqk6jtSvbE3WPlf": "並肩坐好，往後也要這樣一起坐很久", // DSC07974.jpg
+};

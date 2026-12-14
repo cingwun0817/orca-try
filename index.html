@@ -66,6 +66,15 @@
   .letter { max-width: 34em; margin: 12vh auto 8vh; text-align: center; font-size: 1.1rem; }
   .letter .heart { color: var(--rose); font-size: 1.4rem; }
 
+  /* 結婚紀念日 */
+  .together { max-width: 26em; margin: -4vh auto 8vh; padding: 1.6em 1em 1.4em; text-align: center; border-top: 1px solid var(--blush); border-bottom: 1px solid var(--blush); }
+  .together small { display: block; color: var(--gold); letter-spacing: .4em; font-size: .85rem; }
+  .together .days { margin: .2em 0 0; font-size: 1.1rem; letter-spacing: .1em; }
+  .together .days b { font-size: clamp(2.6rem, 11vw, 3.4rem); font-weight: 600; color: var(--rose); letter-spacing: .04em; margin-right: .15em; font-variant-numeric: tabular-nums; }
+  .together .ymd { margin: 0; color: var(--soft); letter-spacing: .12em; }
+  .together .next { margin: .9em 0 0; font-size: .95rem; letter-spacing: .08em; }
+  .together .next.today { color: var(--rose); font-size: 1.15rem; }
+
   .chapter { margin: 10vh 0 4vh; text-align: center; }
   .chapter small { display: block; color: var(--gold); letter-spacing: .4em; font-size: .85rem; }
   .chapter h2 { font-size: clamp(1.5rem, 5vw, 2.1rem); font-weight: 600; margin: .3em 0 .2em; letter-spacing: .08em; }
@@ -164,6 +173,13 @@
     <p class="heart">♡</p>
   </section>
 
+  <section class="together" aria-label="結婚紀念日" hidden>
+    <small>2017・05・03 至今</small>
+    <p class="days">我們結婚已經 <b id="ann-days"></b>天</p>
+    <p class="ymd" id="ann-ymd"></p>
+    <p class="next" id="ann-next"></p>
+  </section>
+
   <div id="featured"></div>
 
   <section class="ending">
@@ -193,6 +209,21 @@
   <div class="lb-count"></div>
 </dialog>
 
+<script src="anniversary.js"></script>
+<script>
+  // 結婚紀念日：每分鐘重算一次，跨午夜（台灣時間）自動更新
+  function renderAnniversary() {
+    const a = anniversary(taipeiToday());
+    const $ = id => document.getElementById(id);
+    $("ann-days").textContent = a.days.toLocaleString("zh-TW");
+    $("ann-ymd").textContent = `${a.years} 年 ${a.months} 個月 ${a.rest} 天`;
+    $("ann-next").textContent = a.isToday ? `今天是我們結婚 ${a.nth} 週年 ♡` : `距離 ${a.nth} 週年紀念日，還有 ${a.left} 天`;
+    $("ann-next").classList.toggle("today", a.isToday);
+    document.querySelector(".together").hidden = false;
+  }
+  renderAnniversary();
+  setInterval(renderAnniversary, 60e3);
+</script>
 <script src="photos.js"></script>
 <script>
   const img = (id, w) => `https://drive.google.com/thumbnail?id=${id}&sz=w${w}`;

@@ -1,5 +1,5 @@
 // 精挑細選照片的小註解：fileId → 一句話。想改就直接改句子；刪掉那一行，那張照片就不顯示註解。
-const CAPTIONS = {
+window.CAPTIONS = {
   "1IBAQMRETHBcjv5WW-jbCSulEEUh7ZZlb": "妳站在書櫃旁的窗邊，整間書房都亮了", // DSC07530.jpg
   "17Pnot4xF2qA6GSZyNLSAuPBPNvAZqX38": "從背後牽住妳的手，妳笑得好害羞", // DSC07546.jpg
   "1xNyGRcAgvfEXD4oy0spTU4xMQ_NlZ2c0": "妳往我身上一靠，我差點站不穩", // DSC07562.jpg
